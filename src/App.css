@@ -1,0 +1,57 @@
+.stage {
+  position: relative;
+  min-height: 100dvh;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+}
+
+.headline {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.actions {
+  margin-top: 22px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+.yesButton {
+  background: linear-gradient(135deg, #ff3d77, #ff7a3d);
+  color: white;
+  border: 0;
+  padding: 12px 18px;
+  font-weight: 700;
+  box-shadow: 0 12px 26px rgba(255, 61, 119, 0.25);
+}
+
+.yesButton:hover {
+  filter: brightness(1.05);
+}
+
+.noButton {
+  padding: 12px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.noButton.floating {
+  position: absolute;
+}
+
+.noButton.noAnchor {
+  visibility: hidden;
+  pointer-events: none;
+}
